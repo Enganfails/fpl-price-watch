@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:10:43.925609+00:00",
+  "updated_at": "2026-12-23T01:57:11.529860+00:00",
   "source": "https://fpl-price-watch.enganfails.workers.dev",
   "threshold": "80%",
   "risers": [
@@ -9,9 +9,9 @@
       "team": "Brighton",
       "position": "MID",
       "price": 5.0,
-      "progress": 88.0,
-      "predicted_tonight": 97.8,
-      "per_hour": 0.42
+      "progress": 88.3,
+      "predicted_tonight": 95.3,
+      "per_hour": 0.31
     },
     {
       "id": 5,
@@ -20,8 +20,8 @@
       "position": "DEF",
       "price": 6.5,
       "progress": 89.1,
-      "predicted_tonight": 88.5,
-      "per_hour": -0.03
+      "predicted_tonight": 88.7,
+      "per_hour": -0.02
     },
     {
       "id": 515,
@@ -30,8 +30,8 @@
       "position": "MID",
       "price": 6.2,
       "progress": 83.7,
-      "predicted_tonight": 84.4,
-      "per_hour": 0.03
+      "predicted_tonight": 84.0,
+      "per_hour": 0.01
     },
     {
       "id": 6,
@@ -40,30 +40,20 @@
       "position": "DEF",
       "price": 5.9,
       "progress": 82.8,
-      "predicted_tonight": 82.7,
-      "per_hour": -0.0
+      "predicted_tonight": 82.9,
+      "per_hour": 0.0
     }
   ],
   "fallers": [
     {
-      "id": 129,
-      "name": "Ayari",
-      "team": "Brighton",
+      "id": 288,
+      "name": "Dowell",
+      "team": "Hull City",
       "position": "MID",
-      "price": 5.3,
-      "progress": -95.5,
-      "predicted_tonight": -105.0,
-      "per_hour": -0.41
-    },
-    {
-      "id": 671,
-      "name": "Gunter",
-      "team": "Spurs",
-      "position": "GK",
-      "price": 4.0,
-      "progress": -92.7,
-      "predicted_tonight": -102.5,
-      "per_hour": -0.42
+      "price": 4.3,
+      "progress": -96.2,
+      "predicted_tonight": -102.7,
+      "per_hour": -0.29
     },
     {
       "id": 210,
@@ -71,29 +61,19 @@
       "team": "Crystal Palace",
       "position": "MID",
       "price": 5.3,
-      "progress": -100.0,
-      "predicted_tonight": -102.1,
-      "per_hour": -0.09
+      "progress": -100.1,
+      "predicted_tonight": -101.0,
+      "per_hour": -0.04
     },
     {
-      "id": 288,
-      "name": "Dowell",
-      "team": "Hull City",
+      "id": 129,
+      "name": "Ayari",
+      "team": "Brighton",
       "position": "MID",
-      "price": 4.3,
-      "progress": -95.9,
-      "predicted_tonight": -99.5,
-      "per_hour": -0.15
-    },
-    {
-      "id": 178,
-      "name": "Bidwell",
-      "team": "Coventry City",
-      "position": "DEF",
-      "price": 4.0,
-      "progress": -99.2,
-      "predicted_tonight": -99.2,
-      "per_hour": 0.0
+      "price": 5.3,
+      "progress": -95.7,
+      "predicted_tonight": -100.5,
+      "per_hour": -0.22
     },
     {
       "id": 508,
@@ -101,39 +81,9 @@
       "team": "Spurs",
       "position": "DEF",
       "price": 3.9,
-      "progress": -98.3,
-      "predicted_tonight": -99.2,
-      "per_hour": -0.04
-    },
-    {
-      "id": 648,
-      "name": "Bahoya",
-      "team": "Leeds",
-      "position": "MID",
-      "price": 4.8,
-      "progress": -98.6,
-      "predicted_tonight": -98.6,
-      "per_hour": 0.0
-    },
-    {
-      "id": 455,
-      "name": "Tonali",
-      "team": "Spurs",
-      "position": "MID",
-      "price": 5.2,
-      "progress": -96.1,
-      "predicted_tonight": -97.8,
-      "per_hour": -0.07
-    },
-    {
-      "id": 224,
-      "name": "Nketiah",
-      "team": "Crystal Palace",
-      "position": "FW",
-      "price": 5.3,
-      "progress": -94.1,
-      "predicted_tonight": -97.5,
-      "per_hour": -0.15
+      "progress": -98.4,
+      "predicted_tonight": -99.6,
+      "per_hour": -0.05
     },
     {
       "id": 492,
@@ -146,6 +96,16 @@
       "per_hour": 0.0
     },
     {
+      "id": 455,
+      "name": "Tonali",
+      "team": "Spurs",
+      "position": "MID",
+      "price": 5.2,
+      "progress": -96.1,
+      "predicted_tonight": -97.2,
+      "per_hour": -0.05
+    },
+    {
       "id": 3,
       "name": "Meslier",
       "team": "Arsenal",
@@ -156,14 +116,24 @@
       "per_hour": 0.0
     },
     {
+      "id": 224,
+      "name": "Nketiah",
+      "team": "Crystal Palace",
+      "position": "FW",
+      "price": 5.3,
+      "progress": -94.2,
+      "predicted_tonight": -95.5,
+      "per_hour": -0.06
+    },
+    {
       "id": 454,
       "name": "Elanga",
       "team": "Newcastle",
       "position": "MID",
       "price": 6.0,
       "progress": -92.6,
-      "predicted_tonight": -93.8,
-      "per_hour": -0.05
+      "predicted_tonight": -93.6,
+      "per_hour": -0.04
     },
     {
       "id": 29,
@@ -176,23 +146,13 @@
       "per_hour": 0.0
     },
     {
-      "id": 606,
-      "name": "Rowe",
-      "team": "Aston Villa",
-      "position": "DEF",
+      "id": 671,
+      "name": "Gunter",
+      "team": "Spurs",
+      "position": "GK",
       "price": 4.0,
-      "progress": -93.5,
-      "predicted_tonight": -93.5,
-      "per_hour": 0.0
-    },
-    {
-      "id": 603,
-      "name": "Lienou",
-      "team": "Leeds",
-      "position": "DEF",
-      "price": 4.0,
-      "progress": -92.9,
-      "predicted_tonight": -92.9,
+      "progress": -92.7,
+      "predicted_tonight": -92.7,
       "per_hour": 0.0
     },
     {
@@ -202,18 +162,18 @@
       "position": "DEF",
       "price": 5.9,
       "progress": -91.0,
-      "predicted_tonight": -92.5,
+      "predicted_tonight": -92.4,
       "per_hour": -0.06
     },
     {
-      "id": 31,
-      "name": "Konsa",
-      "team": "Arsenal",
+      "id": 606,
+      "name": "Rowe",
+      "team": "Aston Villa",
       "position": "DEF",
-      "price": 4.6,
-      "progress": -87.2,
-      "predicted_tonight": -92.1,
-      "per_hour": -0.21
+      "price": 4.0,
+      "progress": -93.4,
+      "predicted_tonight": -91.9,
+      "per_hour": 0.07
     },
     {
       "id": 532,
@@ -222,18 +182,38 @@
       "position": "DEF",
       "price": 4.7,
       "progress": -91.3,
-      "predicted_tonight": -91.6,
+      "predicted_tonight": -91.5,
       "per_hour": -0.01
     },
     {
-      "id": 336,
-      "name": "Okafor",
-      "team": "Leeds",
+      "id": 31,
+      "name": "Konsa",
+      "team": "Arsenal",
+      "position": "DEF",
+      "price": 4.6,
+      "progress": -87.4,
+      "predicted_tonight": -90.7,
+      "per_hour": -0.15
+    },
+    {
+      "id": 178,
+      "name": "Bidwell",
+      "team": "Coventry City",
+      "position": "DEF",
+      "price": 4.0,
+      "progress": -99.0,
+      "predicted_tonight": -89.4,
+      "per_hour": 0.43
+    },
+    {
+      "id": 432,
+      "name": "Mainoo",
+      "team": "Man Utd",
       "position": "MID",
-      "price": 5.6,
-      "progress": -83.2,
-      "predicted_tonight": -89.7,
-      "per_hour": -0.28
+      "price": 5.5,
+      "progress": -87.7,
+      "predicted_tonight": -89.3,
+      "per_hour": -0.07
     },
     {
       "id": 233,
@@ -242,7 +222,7 @@
       "position": "DEF",
       "price": 4.5,
       "progress": -88.3,
-      "predicted_tonight": -89.3,
+      "predicted_tonight": -89.2,
       "per_hour": -0.04
     },
     {
@@ -251,29 +231,19 @@
       "team": "Ipswich Town",
       "position": "DEF",
       "price": 3.9,
-      "progress": -88.0,
-      "predicted_tonight": -88.8,
+      "progress": -88.1,
+      "predicted_tonight": -88.7,
       "per_hour": -0.03
     },
     {
-      "id": 535,
-      "name": "Alderete",
-      "team": "Sunderland",
-      "position": "DEF",
-      "price": 4.8,
-      "progress": -87.7,
-      "predicted_tonight": -88.8,
-      "per_hour": -0.05
-    },
-    {
-      "id": 41,
-      "name": "Buendía",
-      "team": "Aston Villa",
-      "position": "MID",
-      "price": 5.7,
-      "progress": -86.4,
-      "predicted_tonight": -88.4,
-      "per_hour": -0.09
+      "id": 301,
+      "name": "Palmer",
+      "team": "Ipswich Town",
+      "position": "GK",
+      "price": 3.9,
+      "progress": -87.5,
+      "predicted_tonight": -88.5,
+      "per_hour": -0.04
     },
     {
       "id": 381,
@@ -286,26 +256,6 @@
       "per_hour": 0.0
     },
     {
-      "id": 301,
-      "name": "Palmer",
-      "team": "Ipswich Town",
-      "position": "GK",
-      "price": 3.9,
-      "progress": -87.5,
-      "predicted_tonight": -88.2,
-      "per_hour": -0.03
-    },
-    {
-      "id": 432,
-      "name": "Mainoo",
-      "team": "Man Utd",
-      "position": "MID",
-      "price": 5.5,
-      "progress": -87.7,
-      "predicted_tonight": -88.0,
-      "per_hour": -0.01
-    },
-    {
       "id": 193,
       "name": "Wright",
       "team": "Coventry City",
@@ -316,14 +266,44 @@
       "per_hour": 0.0
     },
     {
-      "id": 242,
-      "name": "George",
-      "team": "Everton",
+      "id": 535,
+      "name": "Alderete",
+      "team": "Sunderland",
+      "position": "DEF",
+      "price": 4.8,
+      "progress": -87.7,
+      "predicted_tonight": -87.7,
+      "per_hour": 0.0
+    },
+    {
+      "id": 336,
+      "name": "Okafor",
+      "team": "Leeds",
       "position": "MID",
-      "price": 5.5,
-      "progress": -84.0,
-      "predicted_tonight": -86.8,
-      "per_hour": -0.12
+      "price": 5.6,
+      "progress": -83.4,
+      "predicted_tonight": -87.5,
+      "per_hour": -0.18
+    },
+    {
+      "id": 41,
+      "name": "Buendía",
+      "team": "Aston Villa",
+      "position": "MID",
+      "price": 5.7,
+      "progress": -86.4,
+      "predicted_tonight": -87.4,
+      "per_hour": -0.04
+    },
+    {
+      "id": 495,
+      "name": "Austin",
+      "team": "Spurs",
+      "position": "GK",
+      "price": 4.0,
+      "progress": -85.9,
+      "predicted_tonight": -86.9,
+      "per_hour": -0.04
     },
     {
       "id": 240,
@@ -342,48 +322,28 @@
       "position": "DEF",
       "price": 4.0,
       "progress": -85.1,
-      "predicted_tonight": -86.4,
-      "per_hour": -0.06
+      "predicted_tonight": -85.3,
+      "per_hour": -0.01
     },
     {
-      "id": 495,
-      "name": "Austin",
-      "team": "Spurs",
-      "position": "GK",
-      "price": 4.0,
-      "progress": -85.9,
-      "predicted_tonight": -85.9,
-      "per_hour": 0.0
+      "id": 313,
+      "name": "Clarke",
+      "team": "Ipswich Town",
+      "position": "MID",
+      "price": 5.2,
+      "progress": -83.0,
+      "predicted_tonight": -84.7,
+      "per_hour": -0.08
     },
     {
-      "id": 626,
-      "name": "Zepa",
-      "team": "Fulham",
+      "id": 653,
+      "name": "Samba",
+      "team": "Man City",
       "position": "MID",
       "price": 4.4,
-      "progress": -83.5,
-      "predicted_tonight": -85.7,
-      "per_hour": -0.09
-    },
-    {
-      "id": 412,
-      "name": "Lammens",
-      "team": "Man Utd",
-      "position": "GK",
-      "price": 4.7,
-      "progress": -83.3,
-      "predicted_tonight": -84.7,
-      "per_hour": -0.06
-    },
-    {
-      "id": 316,
-      "name": "Emersonn",
-      "team": "Ipswich Town",
-      "position": "FW",
-      "price": 5.3,
-      "progress": -82.2,
-      "predicted_tonight": -84.4,
-      "per_hour": -0.09
+      "progress": -79.0,
+      "predicted_tonight": -84.2,
+      "per_hour": -0.23
     },
     {
       "id": 351,
@@ -396,14 +356,64 @@
       "per_hour": 0.0
     },
     {
+      "id": 412,
+      "name": "Lammens",
+      "team": "Man Utd",
+      "position": "GK",
+      "price": 4.7,
+      "progress": -83.3,
+      "predicted_tonight": -83.9,
+      "per_hour": -0.03
+    },
+    {
+      "id": 603,
+      "name": "Lienou",
+      "team": "Leeds",
+      "position": "DEF",
+      "price": 4.0,
+      "progress": -92.7,
+      "predicted_tonight": -83.8,
+      "per_hour": 0.4
+    },
+    {
+      "id": 626,
+      "name": "Zepa",
+      "team": "Fulham",
+      "position": "MID",
+      "price": 4.4,
+      "progress": -83.5,
+      "predicted_tonight": -83.5,
+      "per_hour": 0.0
+    },
+    {
+      "id": 316,
+      "name": "Emersonn",
+      "team": "Ipswich Town",
+      "position": "FW",
+      "price": 5.3,
+      "progress": -82.3,
+      "predicted_tonight": -83.5,
+      "per_hour": -0.05
+    },
+    {
+      "id": 242,
+      "name": "George",
+      "team": "Everton",
+      "position": "MID",
+      "price": 5.5,
+      "progress": -84.0,
+      "predicted_tonight": -83.3,
+      "per_hour": 0.03
+    },
+    {
       "id": 469,
       "name": "N.Williams",
       "team": "Nott'm Forest",
       "position": "DEF",
       "price": 4.8,
-      "progress": -81.1,
-      "predicted_tonight": -83.8,
-      "per_hour": -0.12
+      "progress": -81.2,
+      "predicted_tonight": -82.6,
+      "per_hour": -0.06
     },
     {
       "id": 94,
@@ -411,19 +421,9 @@
       "team": "Brentford",
       "position": "MID",
       "price": 5.8,
-      "progress": -78.2,
-      "predicted_tonight": -83.5,
-      "per_hour": -0.23
-    },
-    {
-      "id": 313,
-      "name": "Clarke",
-      "team": "Ipswich Town",
-      "position": "MID",
-      "price": 5.2,
-      "progress": -82.9,
-      "predicted_tonight": -82.9,
-      "per_hour": 0.0
+      "progress": -78.4,
+      "predicted_tonight": -82.0,
+      "per_hour": -0.16
     },
     {
       "id": 327,
@@ -431,19 +431,9 @@
       "team": "Leeds",
       "position": "DEF",
       "price": 4.9,
-      "progress": -79.5,
-      "predicted_tonight": -81.1,
-      "per_hour": -0.07
-    },
-    {
-      "id": 651,
-      "name": "J.Angulo",
-      "team": "Sunderland",
-      "position": "FW",
-      "price": 4.4,
-      "progress": -80.6,
-      "predicted_tonight": -80.6,
-      "per_hour": 0.0
+      "progress": -79.6,
+      "predicted_tonight": -81.5,
+      "per_hour": -0.09
     }
   ]
 }
